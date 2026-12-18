@@ -1,5 +1,1393 @@
 [
     {
+        "category": "UPSC Current Affairs",
+        "title": "UPSC Essentials | Daily subject-wise quiz : Science and Technology MCQs on rare-earth permanent magnets, applications of GPUs and more (Week 193)",
+        "url": "https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/upsc-daily-subject-wise-quiz-science-and-technology-week-193-11008919/",
+        "content": [
+            {
+                "type": "text",
+                "value": "<span style=\"color: #ff0000\"><a style=\"color: #ff0000\" href=\"https://indianexpress.com/section/upsc-current-affairs/upsc-essentials/\" rel=\"noopener\"><strong>UPSC Essentials</strong></a></span>&nbsp;brings to you its initiative of subject-wise quizzes. These quizzes are designed to help you revise some of the most important topics from the static part of the syllabus. Attempt today’s subject quiz on<strong>&nbsp;Science and Technology&nbsp;</strong>to check your progress."
+            },
+            {
+                "type": "text",
+                "value": "<strong>🚨 <a class=\"\" href=\"https://epaper.indianexpress.com/4221694/UPSC-Essentials/November-16-2026#page/1/1\" rel=\"noopener\">Click Here</a> to read the UPSC Essentials magazine for <a class=\"\" href=\"https://epaper.indianexpress.com/4221694/UPSC-Essentials/November-16-2026#page/1/1\" rel=\"noopener\">November&nbsp;2026</a>. Share your views and suggestions in the comment box or at manas.srivastava@indianexpress.com🚨</strong>"
+            },
+            {
+                "type": "heading",
+                "value": "<span style=\"color: #ff0000\"><strong>QUESTION 1</strong></span>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Which of the following elements are used for making NdFeB rare-earth permanent magnets?</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>1. Neodymium</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>2. Praseodymium</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>3. Boron</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>4. Aluminium</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>5. Copper</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>6. Dysprosium</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Select the correct answer using the codes given below:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>(a) 1, 2, 3 and 6 only</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>(b) 1, 2, 4 and 5 only</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>(c) 1, 3, 4, 5 and 6 only</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>(d) 1, 2, 3, 4, 5 and 6</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong><span style=\"color: #ff0000\">Relevance:</span> </strong><em>Rare-earth permanent magnets (REPMs) are critical components in modern technologies, including electric vehicles, wind turbines, electronics and defence equipment. It links the topic with India’s dependence on rare-earth imports, critical mineral security, domestic manufacturing and efforts to strengthen supply chains.</em>"
+            },
+            {
+                "type": "text",
+                "value": "<span style=\"color: #ff0000\"><strong>Explanation</strong></span>"
+            },
+            {
+                "type": "text",
+                "value": "— <a href=\"https://indianexpress.com/article/explained/explained-economics/india-rare-earth-permanent-magnets-china-dependence-11005923/?ref=explained_pg\" class=\"\" rel=\"noopener\">Almost a year after the government announced a scheme to promote domestic manufacturing of rare earth permanent magnets (REPMs), India’s first such manufacturing facility was inaugurated in Hyderabad on Monday (December 14),</a> with an installed capacity of 500 tonnes per annum."
+            },
+            {
+                "type": "text",
+                "value": "— The facility, set up by Midwest Energy, is India’s first integrated, commercial-scale plant for manufacturing sintered neodymium-iron-boron (NdFeB) magnets. It will house the entire production chain under one roof, from processing rare earth oxides to manufacturing finished magnets, including protective coating, testing and packaging."
+            },
+            {
+                "type": "text",
+                "value": "— India currently depends heavily on China for these magnets. During 2024-25, India imported over 53,000 tonnes of rare earth magnets, with over 90% coming from China."
+            },
+            {
+                "type": "text",
+                "value": "— Apart from China, only a few countries – such as Japan and Vietnam – produce these magnets, but their share in the global market remains minimal."
+            },
+            {
+                "type": "text",
+                "value": "— These magnets use light rare-earth elements like neodymium (Nd) and praseodymium (Pr), combined with iron (Fe) and boron (B) for their strong magnetic properties. They also use heavy rare-earth elements such as dysprosium (Dy) and terbium (Tb) to improve susceptibility to demagnetisation, especially at high temperatures."
+            },
+            {
+                "type": "text",
+                "value": "<strong>— Aluminium and Copper are not constituent elements of conventional rare-earth permanent magnets such as NdFeB magnets.</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<span style=\"color: #ff0000\"><strong>Therefore, option (a) is the correct answer.</strong></span>"
+            },
+            {
+                "type": "heading",
+                "value": "<span style=\"color: #ff0000\"><strong>QUESTION 2</strong></span>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>With reference to the meteor shower, consider the following statements:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>1. When the Earth passes through streams of dust and rock during its revolution of the Sun, that meeting leads to a meteor shower.</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>2. The pressure and friction vaporises the rock and causes the surrounding gas molecules to glow — appearing as a brief trail.</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Which one of the following is correct in respect of the above statements?</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>(a) Both Statement 1 and Statement 2 are correct and Statement 2 is the correct explanation for Statement 1.</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>(b) Both Statement 1 and Statement 2 are correct and Statement 2 is not the correct explanation for Statement 1.</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>(c) Statement 1 is correct but Statement 2 is incorrect.</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>(d) Statement 1 is incorrect but Statement 2 is correct.</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong><span style=\"color: #ff0000\">Relevance:</span> </strong><em>Meteor showers are important astronomical phenomena associated with the Earth’s revolution around the Sun. Differentiate between meteoroids, meteors and meteorites and understand the processes responsible for meteor formation.</em>"
+            },
+            {
+                "type": "text",
+                "value": "<span style=\"color: #ff0000\"><strong>Explanation</strong></span>"
+            },
+            {
+                "type": "text",
+                "value": "— <a href=\"https://indianexpress.com/article/explained/explained-sci-tech/why-the-geminid-meteor-shower-is-unique-among-sky-shows-11005422/?ref=explained_pg\" class=\"\" rel=\"noopener\">Meteor showers</a> are commonly known as “shooting stars”. They are not, however, light emitted from a star but streaks of light created by the friction caused when Earth’s atmosphere interacts with space debris or other chunks."
+            },
+            {
+                "type": "text",
+                "value": "— When the Earth passes through streams of dust and rock during its revolution of the Sun, that meeting leads to a meteor shower. The dust and rock may be left by other matter, such as comets or asteroids. The pressure and friction vaporises the rock and causes the surrounding gas molecules to glow — appearing as a brief trail. <strong>Hence, statements 1 and 2 are correct.</strong>"
+            },
+            {
+                "type": "text",
+                "value": "— The Geminid showers derive their name from the constellation Gemini, because the meteors appear to radiate outward from a star inside Gemini when traced backwards. But Gemini’s stars play no role. That is, however, untrue, and the stars of Gemini play no role."
+            },
+            {
+                "type": "text",
+                "value": "— During the Geminids, sand- to pea-sized particles slam into Earth’s atmosphere at roughly 35 kilometres per second (about 126,000 km/h) — according to NASA and the American Meteor Society (AMS)."
+            },
+            {
+                "type": "text",
+                "value": "<strong>Note:</strong> <em>Statement 1 explains the origin of a meteor shower, while Statement 2 describes how individual meteors produce visible streaks of light in the atmosphere.</em>"
+            },
+            {
+                "type": "text",
+                "value": "<span style=\"color: #ff0000\"><strong>Therefore, option (b) is the correct answer.</strong></span>"
+            },
+            {
+                "type": "heading",
+                "value": "<span style=\"color: #ff0000\"><strong>QUESTION 3</strong></span>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>With reference to the Nipah Virus, consider the following statements:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>1. It is a zoonotic virus.</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>2. The virus is known to cause sustained human-to-human transmission during outbreaks.</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>3. The Indian flying fox is considered the natural reservoir for the Nipah Virus.</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>How many of the statements given above are correct?</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>(a) Only one</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>(b) Only two</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>(c) All three</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>(d) None</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong><span style=\"color: #ff0000\">Relevance:</span> </strong><em>The topic links the topic with zoonotic diseases, disease surveillance, One Health approach and India’s preparedness to manage emerging infectious diseases.</em>"
+            },
+            {
+                "type": "text",
+                "value": "<span style=\"color: #ff0000\"><strong>Explanation</strong></span>"
+            },
+            {
+                "type": "text",
+                "value": "— The <a href=\"https://indianexpress.com/article/explained/explained-health/nipah-telangana-virus-spread-new-states-11007291/?ref=explained_pg\" class=\"\" rel=\"noopener\">Nipah virus</a> outbreak in Telangana has raised fresh concerns about the geographical spread of the infection in India, the possibility of human-to-human transmission, and the country’s ability to detect spillovers before they turn into outbreaks."
+            },
+            {
+                "type": "text",
+                "value": "— Nipah is a zoonotic virus, meaning it can spread from animals to humans. Fruit bats, particularly Pteropus medius (the Indian flying fox), are recognised as its natural reservoir. Humans can become infected through exposure to contaminated food, including raw date-palm sap, as in Telangana, or through close contact with infected people. <strong>Hence, statements 1 and 3 are correct.</strong>"
+            },
+            {
+                "type": "text",
+                "value": "— Although Nipah virus can spread from person to person, particularly through close contact with infected individuals, <strong>it has not demonstrated sustained community transmission.</strong> Human-to-human transmission has generally been associated with close contact, including in healthcare settings and households. <strong>Hence, statement 2 is not correct.</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<span style=\"color: #ff0000\"><strong>Therefore, option (b) is the correct answer.</strong></span>"
+            },
+            {
+                "type": "heading",
+                "value": "<span style=\"color: #ff0000\"><strong>QUESTION 4</strong></span>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Which of the following are the applications of the graphics processing units (GPUs)?</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>1. Gaming</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>2. Graphics and video rendering</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>3. Edge Computing</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>4. Quantitative modelling</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>(a) 1 and 2 only</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>(b) 1, 2 and 3 only</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>(c) 1, 3 and 4 only</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>(d) 1, 2, 3 and 4</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong><span style=\"color: #ff0000\">Relevance:</span> </strong><em>Graphics Processing Units (GPUs) are an important component of modern computing technology. The growing use of GPUs in artificial intelligence, machine learning and high-performance computing makes this an important topic.</em>"
+            },
+            {
+                "type": "text",
+                "value": "<span style=\"color: #ff0000\"><strong>Explanation</strong></span>"
+            },
+            {
+                "type": "text",
+                "value": "— Alongside traditional commodities of strategic and commercial significance such as energy, aircraft and coking coal, a relatively new entrant has found explicit mention in the interim bilateral trade agreement between India and the United States – graphics processing units (GPUs), the specialised chips powering the artificial intelligence (AI) revolution."
+            },
+            {
+                "type": "text",
+                "value": "— As part of the agreement, <a href=\"https://indianexpress.com/article/explained/explained-economics/india-us-trade-deal-how-the-gpu-has-become-a-strategic-bargaining-chip-11006271/?ref=explained_pg\" class=\"\" rel=\"noopener\">India intends to purchase American products worth $500 billion over the next five years, including GPUs and other data centre equipment, subject to their availability, technical feasibility and commercial terms, the Commerce Ministry said</a>."
+            },
+            {
+                "type": "text",
+                "value": "— The graphics processing unit, or GPU, has emerged as one of the most important forms of computing technology, both for personal and business use."
+            },
+            {
+                "type": "text",
+                "value": "— GPUs can do complicated graphical computations, resulting in more realistic pictures, animations, visual effects, and smoother gaming."
+            },
+            {
+                "type": "text",
+                "value": "— GPUs can speed up the rendering of images, animations, and videos by performing several graphics tasks concurrently."
+            },
+            {
+                "type": "text",
+                "value": "— GPUs are utilized in edge devices to process data locally and perform AI applications like real-time video analytics, object detection, and autonomous systems, which reduces reliance on cloud-based processing."
+            },
+            {
+                "type": "text",
+                "value": "— Parallel processing using GPUs helps to accelerate computationally expensive mathematical and statistical models."
+            },
+            {
+                "type": "text",
+                "value": "<span style=\"color: #ff0000\"><strong>Therefore, option (d) is the correct answer.</strong></span>"
+            },
+            {
+                "type": "heading",
+                "value": "<span style=\"color: #ff0000\"><strong>QUESTION 5</strong></span>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>With reference to the navigation system, consider the following pairs:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>1. Global Positioning System – European countries</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>2. GLONASS – Russia</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>3. Galileo – United States</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>4. QZSS – China</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>How many of the pairs given above are correctly marked?</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>(a) Only one pair</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>(b) Only two pairs</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>(c) Only three pairs</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>(d) All four pairs</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong><span style=\"color: #ff0000\">Relevance:</span> </strong><em>Satellite-based navigation systems are important applications of space technology. It links the topic with Navigation with Indian Constellation (NavIC), its development by <a rel=\"noopener\" class=\"keywordtourl\" href=\"https://indianexpress.com/about/isro/\">ISRO</a>, regional coverage and applications in positioning, navigation and timing services.</em>"
+            },
+            {
+                "type": "text",
+                "value": "<span style=\"color: #ff0000\"><strong>Explanation</strong></span>"
+            },
+            {
+                "type": "text",
+                "value": "— The <a href=\"https://indianexpress.com/article/explained/explained-sci-tech/india-navic-kargil-critical-national-security-11005624/?ref=explained_pg\" class=\"\" rel=\"noopener\">Indian Space Research Organisation (ISRO) announced it had successfully placed its navigation satellite NVS-03 in its intended orbit in space.</a> “The satellite health is normal and atomic clocks are working satisfactorily. NVS-03 is operationalised from December 03, 2026. The PNT service is restored with the four satellites,” the space agency said."
+            },
+            {
+                "type": "text",
+                "value": "— The successful placement is seen as a major step in reviving India’s indigenous Positioning, Navigation and Timing (PNT) system, popularly known as the Navigation with India Constellation (NavIC) system."
+            },
+            {
+                "type": "text",
+                "value": "— PNT systems are considered strategically important, ranking among critical technologies in the aerospace sector. Countries require indigenous satellite capabilities to facilitate such systems on which military infrastructure and civil sectors (such as telecom, power distribution, and financial settlements) depend for precise timing."
+            },
+            {
+                "type": "text",
+                "value": "<strong>— One of the primary reasons for developing an indigenous satellite navigation system in spite of global systems, like the US’s Global Positioning System or GPS, the Russian GLONASS, the European Galileo, the Chinese Beidou and the Japanese QZSS, is the reliability it offers for defence purposes. Hence, pair 2 is correct and pairs 1, 3 and 4 are not correct.</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<span style=\"color: #ff0000\"><strong>Therefore, option (a) is the correct answer.</strong></span>"
+            },
+            {
+                "type": "heading",
+                "value": "<span style=\"color: #ff0000\">Previous Daily Subject-Wise-Quiz</span>"
+            },
+            {
+                "type": "text",
+                "value": "<a class=\"\" href=\"https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/upsc-essentials-history-quiz-mcq-culture-prelims-2027-11004887/\" rel=\"noopener\">Daily Subject-wise quiz — History, Culture, and Social Issues</a>"
+            },
+            {
+                "type": "text",
+                "value": "<a href=\"https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/upsc-prelims-2027-polity-quiz-week-193-11007184/\" class=\"\" rel=\"noopener\">Daily subject-wise quiz — Polity and Governance (Week 193)</a>"
+            },
+            {
+                "type": "text",
+                "value": "<a class=\"\" href=\"https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/upsc-daily-subject-wise-quiz-science-and-technology-week-192-10998875/\" rel=\"noopener\">Daily subject-wise quiz —&nbsp; Science and Technology (Week 192)</a>"
+            },
+            {
+                "type": "text",
+                "value": "<a class=\"\" href=\"https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/upsc-essentials-daily-subject-wise-quiz-economy-week-192-11000359/\" rel=\"noopener\">Daily subject-wise quiz — Economy (Week 192)</a>"
+            },
+            {
+                "type": "text",
+                "value": "<a class=\"\" href=\"https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/upsc-daily-subject-quiz-environment-and-geography-week-192-11001940/\" rel=\"noopener\">Daily subject-wise quiz — Environment and Geography (Week 192)</a>"
+            },
+            {
+                "type": "text",
+                "value": "<a class=\"\" href=\"https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/upsc-daily-subject-quiz-international-relations-week-192-11004198/\" rel=\"noopener\">Daily subject-wise quiz – International Relations (Week 192)</a>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Stay updated</strong>&nbsp;with the latest&nbsp;<strong>UPSC articles</strong>&nbsp;by joining our&nbsp;<strong>Telegram channel</strong>&nbsp;–&nbsp;<strong><a class=\"keywordtourl\" href=\"https://indianexpress.com/\" rel=\"noopener\">IndianExpress</a>&nbsp;UPSC Hub</strong>, and follow us on<strong><a class=\"\" href=\"https://www.instagram.com/indianexpressupschub/\" rel=\"noopener\" target=\"_blank\">&nbsp;Instagram</a></strong>&nbsp;and&nbsp;<strong>X</strong>"
+            }
+        ],
+        "date": "2026-12-18"
+    },
+    {
+        "category": "UPSC Current Affairs",
+        "title": "UPSC Key: Interim Trade Deal, Martial Tunes and Pietra Dura",
+        "url": "https://indianexpress.com/article/upsc-current-affairs/upsc-key-interim-trade-deal-martial-tunes-and-pietra-dura-11008847/",
+        "content": [
+            {
+                "type": "text",
+                "value": "<strong>Important topics and their relevance in UPSC CSE exam for December 16, 2026.&nbsp;<a href=\"https://indianexpress.com/article/upsc-current-affairs/upsc-key-g20-summit-cloud-computing-and-healthcare-sector-in-india-11007076/\" class=\"\" rel=\"noopener\">If you missed the December 15, 2026 UPSC CSE exam key from the Indian Express, read it here</a></strong>"
+            },
+            {
+                "type": "text",
+                "value": "<span style=\"color: #ff0000\"><strong>Front Page</strong></span>"
+            },
+            {
+                "type": "text",
+                "value": "<strong><a href=\"https://indianexpress.com/article/india/india-us-trade-deal-signed-narendra-modi-donald-trump-11005811/\" class=\"\" rel=\"noopener\">India, US take landmark first step to seal interim bilateral trade agreement</a></strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Syllabus:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Preliminary Examination:&nbsp;</strong>Current events of national and international importance."
+            },
+            {
+                "type": "text",
+                "value": "<strong>Mains Examination:</strong>&nbsp;General Studies II: Bilateral, regional and global groupings and agreements involving India and/or affecting India’s Interests."
+            },
+            {
+                "type": "text",
+                "value": "<strong>What’s the ongoing story:</strong>In a breakthrough after nearly two years of intense negotiations punctuated with spells of strained relations, India and the US announced early Tuesday that they have “reached substantial conclusion in the negotiations for an Interim Bilateral Trade Agreement”, the first phase of “reciprocal and mutually beneficial trade”, although the final tariff rates for Indian goods are still pending in view of the scheduled January hearing in the US on Section 301 investigations."
+            },
+            {
+                "type": "text",
+                "value": "<strong>Key Points to Ponder:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "• The first phase of the broader India–US Bilateral Trade Agreement negotiations—what are the key takeaways?"
+            },
+            {
+                "type": "text",
+                "value": "• When were India and the United States’ Bilateral Trade Agreement negotiations launched?"
+            },
+            {
+                "type": "text",
+                "value": "• What is meant by the expression “substantial conclusion” of trade negotiations?"
+            },
+            {
+                "type": "text",
+                "value": "• How substantial conclusion of trade negotiations is different from the formal signing and entry into force of an agreement?"
+            },
+            {
+                "type": "text",
+                "value": "• What is the target set by India and the United States for increasing their annual bilateral trade by 2030?"
+            },
+            {
+                "type": "text",
+                "value": "• What are the major opportunities that the proposed interim trade agreement is expected to create for Indian farmers, fishermen, workers, MSMEs and start-ups?"
+            },
+            {
+                "type": "text",
+                "value": "• What is meant by preferential market access in international trade?"
+            },
+            {
+                "type": "text",
+                "value": "• What are the major labour-intensive sectors in India that are expected to benefit from preferential tariff treatment under the India–US interim trade arrangement?"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Key Takeaways:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "• In the presence of Prime Minister Narendra Modi and President <a rel=\"noopener\" class=\"keywordtourl\" href=\"https://indianexpress.com/about/donald-trump/\">Donald Trump</a> who hailed the announcement, Union Commerce Minister Piyush Goyal and US Trade Representative Jamieson Greer signed a joint statement in Miami."
+            },
+            {
+                "type": "text",
+                "value": "• Trump called it a “very large deal… one of the biggest trade deals ever made” targeting USD 500 billion. Modi described it as “a very important deal which creates new history in the India-US relationship”, one that “addresses the interests of our farmers, fishermen, workers, youngsters in startups, and guarantees great opportunities for all sections of society”."
+            },
+            {
+                "type": "text",
+                "value": "• The joint statement signed by Goyal and Greer stated: “On February 13, 2025, President Donald J Trump and Prime Minister Narendra Modi launched the US-India Bilateral Trade Agreement (BTA) negotiations. In pursuance thereof, on December 14, 2026, in Doral, Florida, President Donald J Trump and Prime Minister Narendra Modi confirmed that the United States of America (“the United States”) and the Republic of India (“India”) have reached substantial conclusion in the negotiations for an Interim Bilateral Trade Agreement (Interim Agreement) regarding reciprocal and mutually beneficial trade.”<br>\n“The Interim Agreement will strengthen the bilateral economic relationship and is the first component of the broader US-India BTA negotiations. The United States and India will now begin their respective necessary internal processes to prepare the Interim Agreement for signature and entry into force,” it stated."
+            },
+            {
+                "type": "text",
+                "value": "• The two leaders met around 2 am IST on the sidelines of the summit of G20 leaders. Trump told Modi: “We have had a great relationship, right from the beginning. We have had a great, great relationship, Prime Minister.” He recalled his visit to India in February 2020 where he said that there was a massive crowd inside the stadium and outside as well.<br>\nModi said, “This is a deal which is a very strong deal that will help in building a very bright future for India. And I would like to thank President Donald Trump for his guidance. And both teams have worked very hard, and both teams deserve their credit.”"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Do You Know:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<a href=\"https://indianexpress.com/profile/author/ravi-dutta-mishra/\" rel=\"noopener\"><strong>Ravi Dutta Mishra</strong></a> writes in <strong><a href=\"https://indianexpress.com/article/explained/explained-economics/modi-trump-g20-bilateral-whats-agreed-and-what-it-means-for-india-11006061/\" class=\"\" rel=\"noopener\">$500 billion in US purchases: What India has committed to under trade deal</a></strong>"
+            },
+            {
+                "type": "text",
+                "value": "• To be sure, the India-US agreement is not a traditional World Trade Organisation-compliant free trade agreement (FTA) where both countries liberalise tariffs on each side. The US has sought unilateral concessions from most trade partners. And US tariffs are expected to go up from 10% to 17% after the deal comes into effect."
+            },
+            {
+                "type": "text",
+                "value": "• The first tranche of the India-US deal covers goods and the talks on services are expected to follow next year."
+            },
+            {
+                "type": "text",
+                "value": "• United States Trade Representative (USTR) Jamieson Greer indicated deep gains in the Indian market. He said India has committed to “eliminate or reduce tariffs” on all US industrial goods and a “wide range of US food and agricultural products”. “In addition, India committed to purchase $500 billion of US energy products, aircraft and aircraft parts, technology products, and coal over the next 5 years,” he said."
+            },
+            {
+                "type": "text",
+                "value": "• Since the leaders announced only the substantial conclusion of the deal, no information on final tariffs was given out. The USTR proposed a 25% tariff on India, suggesting that it could drop to 17% when New Delhi signs the deal."
+            },
+            {
+                "type": "text",
+                "value": "• India would get preferential access for diamonds, lab-grown diamonds, precious stones and jewellery in a US import market worth approximately $44 billion, the ministry said, adding there will be a “concessional tariff” pathway into the US market."
+            },
+            {
+                "type": "text",
+                "value": "• The ministry said India will get a tariff advantage for key exports, including plastics and rubber, organic chemicals, electrical and mechanical machinery and components, and high-technology equipment."
+            },
+            {
+                "type": "text",
+                "value": "• Under the deal, if India were to purchase $500 billion worth of US items, they could include energy, aircraft and aircraft engines, GPUs and other data centre goods, coking coal, and other products. India has also opened several farm sectors, particularly apples and cotton, which directly compete with US exports."
+            },
+            {
+                "type": "text",
+                "value": "• As per the framework agreement that both countries agreed to in February, India agreed to eliminate or reduce tariffs on all US industrial goods and a wide range of US food and agricultural products, including dried distillers’ grains (DDGs), red sorghum, tree nuts, fresh and processed fruit, soybean oil, wine and spirits, and “additional products”. Some farmers’ associations are anxious over the agreement. “Let us not forget that the per-farmer subsidies in the US were 12994 USD in 2020, which have since then increased, while India’s comparable subsidy is merely 236 USD. Similarly, the US has notified 4,998 sanitary and phytosanitary measures (SPSMs) to the WTO, compared to just 391 by India,” a farmers’ association said in a letter to PM Modi."
+            },
+            {
+                "type": "text",
+                "value": "<strong>Other Important Articles Covering the same topic:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "📍<a href=\"https://indianexpress.com/article/business/india-trade-deals-united-states-european-union-canada-uk-australia-export-led-growth-11007411/\" class=\"\" rel=\"noopener\">Trade deals set export-led growth agenda; reforms, global competition ahead</a>"
+            },
+            {
+                "type": "text",
+                "value": "📍<a href=\"https://indianexpress.com/article/explained/explained-economics/india-us-trade-deal-negotiations17-percent-tariff-piyush-goyal-11007408/\" class=\"\" rel=\"noopener\">Farm shield, $500-bn goal, 17% tariff or less</a>"
+            },
+            {
+                "type": "text",
+                "value": "📍<a href=\"https://indianexpress.com/article/business/india-us-interim-trade-deal-new-delhi-to-cut-tariffs-buy-500-billion-american-goods-says-ustr-jamieson-greer-piyush-goyal-g20-11006679/\" class=\"\" rel=\"noopener\">India to cut or scrap tariffs on ‘all’ US industrial goods: Greer</a>"
+            },
+            {
+                "type": "text",
+                "value": "📍<a href=\"https://indianexpress.com/article/business/india-us-trade-deal-imports-not-legally-binding-piyush-goyal-narednra-modi-donald-trump-11006214/\" class=\"\" rel=\"noopener\">‘$500-bn imports under US trade deal not legally binding’</a>"
+            },
+            {
+                "type": "text",
+                "value": "📍<a href=\"https://indianexpress.com/article/explained/explained-economics/modi-trump-g20-bilateral-whats-agreed-and-what-it-means-for-india-11006061/\" class=\"\" rel=\"noopener\">Interim trade deal: What India, US have agreed to</a>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Previous year UPSC Mains Question Covering similar theme:</strong><br>\n📍‘What introduces friction into the ties between India and the United States is that Washington is still unable to find for India a position in its global strategy, which would satisfy India’s National self-esteem and ambitions’. Explain with suitable examples. <strong>(UPSC GS2, 2019)</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<span style=\"color: #ff0000\"><strong>Nation</strong></span>"
+            },
+            {
+                "type": "text",
+                "value": "<strong><a href=\"https://indianexpress.com/article/india/pm-narendra-modi-g20-summit-energy-security-ai-proposals-11007435/\" class=\"\" rel=\"noopener\">Ensuring energy security for vast country like India important for all humanity: PM</a></strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Syllabus:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Preliminary Examination:&nbsp;</strong>Current events of national and international importance."
+            },
+            {
+                "type": "text",
+                "value": "<strong>Mains Examination:&nbsp;</strong>General Studies III: Infrastructure: Energy, Ports, Roads, Airports, Railways etc."
+            },
+            {
+                "type": "text",
+                "value": "<strong>What’s the ongoing story:</strong>Underlining that “energy security is the foundation upon which shared aspirations for economic growth and innovation rest”, Prime Minister Narendra Modi on Tuesday proposed a clean cooking partnership, grid equipment supply chains and joint critical-mineral recycling centres in the Global South, while highlighting seafarers’ role in energy security amid crises in West Asia and Ukraine."
+            },
+            {
+                "type": "text",
+                "value": "<strong>Key Points to Ponder:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "• What is energy security?"
+            },
+            {
+                "type": "text",
+                "value": "• What are the three essential elements of energy abundance highlighted by Prime Minister Narendra Modi at the G20 summit?"
+            },
+            {
+                "type": "text",
+                "value": "• Why did the Prime Minister describe India’s energy security as important for all humanity?"
+            },
+            {
+                "type": "text",
+                "value": "• What is the significance of non-fossil fuel sources accounting for approximately 55 per cent of India’s power capacity?"
+            },
+            {
+                "type": "text",
+                "value": "• What is the G20 Clean Cooking Partnership proposed by India?"
+            },
+            {
+                "type": "text",
+                "value": "• What is the significance of India’s target of achieving 100 GW of nuclear energy capacity by 2047?"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Key Takeaways:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "• “We can achieve our vision for energy abundance only when enough energy is available, when its supply is reliable, and when prices are affordable, every country is pursuing its own strategies to achieve these goals. It is the responsibility of every government to fulfil its energy needs, and for India, India is a vast country, and ensuring energy security for a country as vast as India is important for all humanity.”"
+            },
+            {
+                "type": "text",
+                "value": "• The Prime Minister said that today, the share of non-fossil fuel sources in power capacity is about 55%. “In just the last one year, we have increased this capacity by 55 gigawatts, and we have done extensive reforms in the nuclear energy sector, opening up new opportunities for private sector participation.”"
+            },
+            {
+                "type": "text",
+                "value": "• “Work is being done at a fast pace on small modular reactors, energy storage, and modern grids. We are working towards our goal of achieving 100 gigawatts of nuclear energy capacity by 2047,” he said, adding that the “G20 can play an important role in helping us achieve our shared vision for energy security.” “To achieve this, we must pay special attention to certain areas where our collective efforts can bring about significant change,” he said."
+            },
+            {
+                "type": "text",
+                "value": "• With respect to clean cooking, Modi said that one in four people in the world today is deprived of clean fuel and technology for cooking. He said India has focused in a big way on finding solutions for this. Under the Ujwala scheme, 150 million women have been given LPG connections. Putting his first proposal, Modi said, “Our proposal is to launch a G20 clean cooking partnership.”"
+            },
+            {
+                "type": "text",
+                "value": "• Second, he said, “We must start a G20 grid equipment supply chains initiative. Today, it takes up to four years to get a large transformer. This delay also increases costs of electricity projects. India is working towards almost doubling its capacity to manufacture transformers by 2028-2029.”"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Do You Know:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "• India is trying to carry forward the outcomes of its own presidency in 2023, and then of the presidencies of Brazil and South Africa that followed, as the G20 begins a new cycle.<br>\nIn a fragmented world, officials say, the G20 remains the premier forum for international economic cooperation. Its members now account for more than 85% of global GDP, 75% of global trade, and over two-thirds of the world’s population."
+            },
+            {
+                "type": "text",
+                "value": "<strong>Other Important Articles Covering the same topic:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "📍<a href=\"https://indianexpress.com/article/opinion/columns/the-clean-energy-transition-has-become-messy-9310119/\" class=\"\" rel=\"noopener\">The clean energy transition has become messy</a>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Previous year UPSC Mains Question Covering similar theme:</strong><br>\n📍“Access to affordable, reliable, sustainable and modern energy is the sine qua non to achieve Sustainable Development Goals (SDGs)”.Comment on the progress made in India in this regard. <strong>(UPSC, GS3, 2018)</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong><a href=\"https://indianexpress.com/article/india/india-canada-australia-to-deepen-cooperation-in-ai-chip-design-11007442/\" class=\"\" rel=\"noopener\">India, Australia and Canada to deepen cooperation on AI</a></strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Syllabus:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Preliminary Examination:&nbsp;</strong>Current events of national and international importance."
+            },
+            {
+                "type": "text",
+                "value": "<strong>Mains Examination:</strong>&nbsp;General Studies II: Bilateral, regional and global groupings and agreements involving India and/or affecting India’s Interests."
+            },
+            {
+                "type": "text",
+                "value": "<strong>What’s the ongoing story:</strong>INDIA, CANADA and Australia agreed to deepen cooperation in Artificial Intelligence, semiconductor design and innovation support, as Prime Minister Narendra Modi, Canadian PM Mark Carney and Australian PM Anthony Albanese met for the Australia-Canada-India Technology and Innovation (ACITI) Partnership on the sidelines of the G20 leaders’ summit in Miami on Tuesday."
+            },
+            {
+                "type": "text",
+                "value": "<strong>Key Points to Ponder:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "• What is the Australia-Canada-India Technology and Innovation (ACITI) Partnership?"
+            },
+            {
+                "type": "text",
+                "value": "• What were the major areas of cooperation agreed upon by India, Australia and Canada at their first leaders’ summit in Miami?"
+            },
+            {
+                "type": "text",
+                "value": "• What is meant by trusted AI adoption?"
+            },
+            {
+                "type": "text",
+                "value": "• What is semiconductor design?"
+            },
+            {
+                "type": "text",
+                "value": "• why India, Australia and Canada have identified semiconductor design as a priority area for cooperation."
+            },
+            {
+                "type": "text",
+                "value": "• What is the significance of the proposed ACITI Symposium on the Application of AI in Humanitarian Assistance and Disaster Relief?"
+            },
+            {
+                "type": "text",
+                "value": "• India, Australia and Canada possess complementary strengths, capabilities and innovation ecosystems—How these advantages can be leveraged to strengthen cooperation in artificial intelligence and semiconductor design?"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Key Takeaways:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "• This assumes significance at a time when the US and China are in a race to develop AI, and India, Australia and Canada are trying to develop their own capabilities in these sectors. The partnership was formed in November 2025 in Johannesburg on the sidelines of the G20 leaders summit in South Africa, when the three leaders had launched the ACITI."
+            },
+            {
+                "type": "text",
+                "value": "• The three leaders agreed on Tuesday to focus on AI trust and adoption, ACITI Symposium on Application of AI in Humanitarian Assistance and Disaster Relief, Track 1.5 Dialogue on Technology and Innovation, and ACITI Student AI and Semiconductor Design Hackathons among other initiatives."
+            },
+            {
+                "type": "text",
+                "value": "• According to the joint statement, the leaders recognised the “shared strengths, capabilities and innovation ecosystems of the three countries. They underscored the importance of deepening cooperation in critical and emerging technologies, strengthening resilient supply chains and harnessing technological innovation, including Artificial Intelligence (AI), for the benefit of their societies”."
+            },
+            {
+                "type": "text",
+                "value": "• According to the joint statement, they encouraged greater collaboration among the innovation ecosystems of the three countries, including through student and researcher exchanges, hackathons and innovation challenges, dialogues involving industry, academia and think tanks, and exploring cooperation in areas such as cross-border digital interoperability. They directed their relevant institutions to continue working together to identify and advance practical initiatives under ACITI."
+            },
+            {
+                "type": "text",
+                "value": "<strong>Do You Know:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<a href=\"https://indianexpress.com/profile/guest-writer/sneha-bhagat/\" rel=\"noopener\"><strong>Sneha Bhagat</strong></a> Writes in <strong><a href=\"https://indianexpress.com/article/opinion/columns/at-g20-aciti-technology-alliance-between-australia-canada-and-india-10384736/\" class=\"\" rel=\"noopener\">At G20, ACITI alliance between Australia, Canada and India,</a> </strong>"
+            },
+            {
+                "type": "text",
+                "value": "• At the G20 Summit 2025, in Johannesburg, Prime Minister Narendra Modi, Canadian Prime Minister Mark Carney, and Australian Prime Minister Anthony Albanese came together to announce the formation of the Australia-Canada-India Technology and Innovation (ACITI) partnership. It seeks to strengthen collaboration in sectors including clean energy, diversified and resilient supply chains — particularly in critical minerals — and the development and mass adoption of artificial intelligence."
+            },
+            {
+                "type": "text",
+                "value": "• Canada is a global heavyweight in foundational AI research, home to some of the pioneers of deep learning. Australia possesses significant deep-tech research ecosystems in quantum and robotics. India, conversely, brings the world’s largest democratic talent pool. Discussions at the upcoming India-Canada Joint Science and Technology Cooperation Committee meeting are expected to prioritise this integration, specifically exploring how Canadian foundational AI models can be deployed atop India’s Digital Public Infrastructure (DPI). This would allow for the<br>\ncreation of population-scale solutions in health and finance."
+            },
+            {
+                "type": "text",
+                "value": "• The Australia-Canada-India Technology and Innovation Partnership is a beacon in a darkening geopolitical landscape. It validates the theory that in a multipolar world, technology is the primary currency of power. By forging this alliance, these three democracies are sending a strong message: They will not be bystanders in the US-China tech war. Instead, they are actively moving beyond old structures to secure their place in the high-tech global order. For the India-Canada relationship specifically, ACITI represents the fact that shared interests in technologies of the future outweigh the disagreements of the past."
+            },
+            {
+                "type": "text",
+                "value": "<strong>Other Important Articles Covering the same topic:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "📍<a href=\"https://indianexpress.com/article/opinion/columns/at-g20-aciti-technology-alliance-between-australia-canada-and-india-10384736/\" class=\"\" rel=\"noopener\">At G20, ACITI alliance between Australia, Canada and India is the clearest sign that global tech power is going multipolar</a>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Previous year UPSC Prelims Question Covering similar theme:</strong><br>\n1) With reference to the “G20 Common Framework”, consider the following statements <strong>(UPSC CSE, 2022)</strong><br>\n1. It is an initiative endorsed by the G20 together with the Paris Club.<br>\n2. It is an initiative to support Low Income Countries with unsustainable debt.<br>\nWhich of the statements given above is/are correct?<br>\n(a) 1 only<br>\n(b) 2 only<br>\n(c) Both 1 and 2<br>\n(d) Neither 1 nor 2"
+            },
+            {
+                "type": "text",
+                "value": "2) In which one of the following groups are all the four countries members of G20? <strong>(UPSC CSE, 2020)</strong><br>\n(a) Argentina, Mexico, South Africa and Turkey<br>\n(b) Australia, Canada, Malaysia and New Zealand<br>\n(c) Brazil, Iran, Saudi Arabia and Vietnam<br>\n(d) Indonesia, Japan, Singapore and South Korea"
+            },
+            {
+                "type": "text",
+                "value": "<strong><a href=\"https://indianexpress.com/article/india/armed-forces-20-new-martial-tunes-rajnath-singh-shed-colonial-traditions-11006612/\" class=\"\" rel=\"noopener\">Forces to march on ragas, Rajnath unveils 20 military martial tunes</a></strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Syllabus:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Preliminary Examination:</strong> Current events of national and international importance"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Mains Examination:&nbsp;</strong>General Studies III: Various Security forces and agencies and their mandate."
+            },
+            {
+                "type": "text",
+                "value": "<strong>What’s the ongoing story:</strong>Indian troops will soon march to a new repertoire of martial tunes inspired by Indian ragas during parades and ceremonial occasions, a decision that forms a part of the military’s effort to move away from colonial-era customs and practices."
+            },
+            {
+                "type": "text",
+                "value": "<strong>Key Points to Ponder:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "• What are martial tunes?"
+            },
+            {
+                "type": "text",
+                "value": "• Why martial tunes are significant in military parades, march-pasts and ceremonial occasions?"
+            },
+            {
+                "type": "text",
+                "value": "• What are Indian ragas?"
+            },
+            {
+                "type": "text",
+                "value": "• What are the three categories of compositions included in the newly released Military Martial Tunes album?"
+            },
+            {
+                "type": "text",
+                "value": "• Why did Defence Minister <a rel=\"noopener\" class=\"keywordtourl\" href=\"https://indianexpress.com/about/rajnath-singh/\">Rajnath Singh</a> emphasise the need to give Indian musical traditions their rightful place in the Armed Forces?"
+            },
+            {
+                "type": "text",
+                "value": "• What is the significance of the compositions ‘Kalingada’ and ‘Vijay’ performed by the Army band on the eve of Vijay Diwas?"
+            },
+            {
+                "type": "text",
+                "value": "• How the introduction of 20 Indian raga-based martial tunes seeks to move the Armed Forces away from colonial-era customs and traditions?"
+            },
+            {
+                "type": "text",
+                "value": "• How can the integration of indigenous musical traditions into military ceremonies strengthen soldiers’ morale, unity, team spirit and camaraderie?"
+            },
+            {
+                "type": "text",
+                "value": "• What is the significance of replacing colonial-era military marching tunes with compositions rooted in India’s cultural heritage?"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Key Takeaways:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "• At an event organised by the Army at the Manekshaw Centre here on Tuesday, Defence Minister Rajnath Singh released a music album featuring 20 martial tunes based on Indian ragas, and said military music is not an import for India but an integral part of the country’s heritage. During the event, the Army band performed ‘Kalingada’, a composition based on Raga Kalingada, and ‘Vijay’ — a composition evoking the spirit of victory — on the eve of Vijay Diwas."
+            },
+            {
+                "type": "text",
+                "value": "• “During the colonial period, military bands were trained to perform British marching tunes, which continued to feature in parades even after Independence. The time has now come to give Indian musical traditions their rightful place in the Armed Forces,” he said, according to a Defence Ministry statement."
+            },
+            {
+                "type": "text",
+                "value": "• The statement said the album — Military Martial Tunes — features compositions for ‘Quick March’, ‘Slow March’ and ‘Fanfare’, which will be performed during parades and other ceremonial occasions. These new compositions will become part of the Army’s existing musical repertoire."
+            },
+            {
+                "type": "text",
+                "value": "• Addressing the gathering of armed forces personnel, Singh said military music rooted in Indian traditions would boost the morale of soldiers and strengthen their sense of unity and esprit de corps (a feeling of unity, pride and loyalty)."
+            },
+            {
+                "type": "text",
+                "value": "• He described the album as an “expression of the cultural confidence emerging from centuries of civilisational continuity,” while commending the Indian Army for integrating cultural heritage into the institutional identity of the Defence Forces. He, however, cautioned the initiative should not be viewed as opposition to foreign melodies or western musical traditions, stating that India’s civilisational ethos has always embraced harmony and cultural exchange. He acknowledged the positive contributions of western traditions, while highlighting the importance of preserving and promoting India’s own cultural identity.<br>\nHe described the 20 Indian raga-based album as a cultural dimension of Aatmanirbhar Bharat."
+            },
+            {
+                "type": "text",
+                "value": "• Defence Minister Rajnath Singh released a new album of 20 military martial tunes based on Indian ragas on December 15, 2026, expanding the Indian Army’s ceremonial repertoire alongside its older colonial-era and regimental marching music"
+            },
+            {
+                "type": "text",
+                "value": "• Over the past five years, the military has sought to incorporate more indigenous texts into its training and strategic studies, highlighting Indian war heroes, leaders and thinkers. It has also moved away from pre-Independence terminology, adopting Indian names for military exercises."
+            },
+            {
+                "type": "text",
+                "value": "<strong>Do You Know:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "• Archival material reveals that in 1953, Rajendra Prasad had written to the then Commander-in-Chief, General Rajendrasinhji that for the past two years an attempt was being made to introduce Indian tunes which could not be played successfully on the instruments used for foreign tunes."
+            },
+            {
+                "type": "text",
+                "value": "• The President advised the Army Chief that music in the Indian Army should be developed on the basis of Indian music. He also suggested that musical instruments should be adapted and, if necessary, even changed to suit the new requirements of an Independent India, which had become a republic three years earlier in 1950.<br>\nBritish marching tunes had remained the mainstay of the brass bands and pipes-and-drums ensembles of the Indian Army, though Indian tunes were gradually being developed by Army musicians. However, these too were played on foreign instruments, and Indian instruments like sitar, santoor, mridangam, etc., were not considered conducive to them at the time."
+            },
+            {
+                "type": "text",
+                "value": "• In a letter written to the President on May 17, 1953, the then Prime Minister Jawaharlal Nehru also expressed his concerns about the adaptability of Indian music in the Army after the President sent him a copy of his letter to the Army Commander-in-Chief."
+            },
+            {
+                "type": "text",
+                "value": "• Nehru was of the view that while Indian music had made great progress in its own particular domain, there was little in it in the way of orchestral or band music. “Recently some attempts have been made. They have not been remarkably successful. From the popular point of view, the success obtained has been largely with cinema tunes, which though catchy, are hardly high class,” he said."
+            },
+            {
+                "type": "text",
+                "value": "• According to Nehru, it was not a question of purely martial music but rather of music suitable for orchestras and bands, more particularly for bands on the march. He said that even the modern Indian orchestras, the very few that existed at the time, used sitars, veenas, sarangis, tablas, etc. “It is a little difficult to imagine people marching with these instruments and playing them at the same time,” he said."
+            },
+            {
+                "type": "text",
+                "value": "• In Nehru’s view, Indian music, as developed, was essentially what might be called chamber music or folk music. He said that while it is very good from that point of view, but how it can be applied to an orchestra or a band was not quite clear."
+            },
+            {
+                "type": "text",
+                "value": "<strong>Other Important Articles Covering the same topic:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "📍<a href=\"https://indianexpress.com/article/cities/chandigarh/president-rajendra-prasad-wanted-to-indianise-army-soundtrack-and-nehru-cautioned-against-10493486/\" class=\"\" rel=\"noopener\">Military Digest: When President Rajendra Prasad wanted to ‘Indianise’ Army soundtrack and Nehru cautioned against sudden change</a>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>The Big Picture</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong><a href=\"https://indianexpress.com/article/long-reads/yuge-yugeen-bharat-museum-in-delhi-raisina-hill-north-block-south-block-kartavya-path-11007149/\" class=\"\" rel=\"noopener\">The museum on a hill</a></strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Syllabus:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Preliminary Examination:&nbsp;</strong>History of India and Indian National Movement"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Main Examination:&nbsp;</strong>General Studies I: Indian culture will cover the salient aspects of Art Forms, literature and Architecture from ancient to modern times."
+            },
+            {
+                "type": "text",
+                "value": "<strong>What’s the ongoing story:</strong> For almost a century, North Block and South Block stood guard on Raisina Hill in Central Delhi, staring down at a road that winds down. The road itself changed names depending on who wielded power, variously called Kingsway, Rajpath and now, Kartavya Path. But the buildings around them stood still. They were built by the British in 1931 to project authority. And for 95 years, they did their job — as offices."
+            },
+            {
+                "type": "text",
+                "value": "<strong>Key Points to Ponder:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "• Yuge Yugeen Bharat National Museum-Know its objectives and key components"
+            },
+            {
+                "type": "text",
+                "value": "• What is the role of a Museum?"
+            },
+            {
+                "type": "text",
+                "value": "• How museums play a crucial role in preserving culture and heritage?"
+            },
+            {
+                "type": "text",
+                "value": "• Why museums are important?"
+            },
+            {
+                "type": "text",
+                "value": "• What are the major issues and challenges with museums in India?"
+            },
+            {
+                "type": "text",
+                "value": "• What is ‘Adaptive Reuse’?"
+            },
+            {
+                "type": "text",
+                "value": "• Know the significance of preserving both tangible and intangible cultural heritage while presenting India’s civilisational history through a national museum."
+            },
+            {
+                "type": "text",
+                "value": "• What are the major stages involved in converting the historic government buildings into a modern museum?"
+            },
+            {
+                "type": "text",
+                "value": "• What are the major architectural and structural considerations involved in converting historic government buildings into museum galleries?"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Key Takeaways:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "• Inside North Block, initially designed by Herbert Baker for a much smaller bureaucracy, the original 400 grand rooms, with their high ceilings and twin corridors, were partitioned with brick and plywood to house the Home and Finance ministries. Then came more plywood, more partitions. By the end, there were almost 800 tiny cabins where there were open halls. False ceilings hid the domes. Air conditioning ducts strangled the stone. Wires hung like veins."
+            },
+            {
+                "type": "text",
+                "value": "• South Block was even more secretive. Behind its thick walls sat the Prime Minister’s Office (PMO), the Foreign Ministry, the Defence Ministry, and the Army’s war room — the rooms where foreign policy was written, where battles and wars were strategised and operationalised."
+            },
+            {
+                "type": "text",
+                "value": "• Then, in 2019, it was decided that the empire’s offices would become part of India’s story. The plan was audacious — a Rs 3,200-crore museum, the “largest in the world”, that would tell 5,000 years of India’s story, from the Indus to <a rel=\"noopener\" class=\"keywordtourl\" href=\"https://indianexpress.com/about/isro/\">ISRO</a>. But a museum can’t be built inside a working government space. First, the buildings had to be emptied."
+            },
+            {
+                "type": "text",
+                "value": "<strong>Do You Know:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "• In December 2024, India signed a pact with France Museums Développement — the people who turned the 12th Century Louvre Palace into the Louvre museum — to give an assessment of how to turn a palace of power into a palace of culture without breaking it.<br>\nThough their mandate is now over, among the many influences that came from this association with the French firm was a thought that a glass dome-like structure could be installed outside the main entrance of the Yuge Yugeen Bharat Museum, on the lines of the glass-and-metal pyramid entrance way at Louvre Paris."
+            },
+            {
+                "type": "text",
+                "value": "• However, after months of deliberation, it was finally decided that the Indian museum needed a more Indian aesthetic. So a peacock-themed glass enclosure is being built over the main entrance at North Block’s Gate No. 8, as the first point of entry for visitors to the museum."
+            },
+            {
+                "type": "text",
+                "value": "• The Yuga Yugeen Bharat National Museum will be developed through Adaptive Reuse, in collaboration with France, renowned for its expertise in such projects, exemplified by the Louvre, Grand Palais, and Hôtel de la Marine. This approach mirrors France’s “Grands Projets” initiative, which saw the transformation of government buildings into iconic cultural spaces, most notably the Louvre. This historical precedent, where a government ministry vacated a landmark building to create a world-class museum, provides a valuable framework for the development of the Yuga Yugeen Bharat National Museum."
+            },
+            {
+                "type": "text",
+                "value": "• Divided into eight thematic zones, the museum will showcase historical events, personalities, ideas and achievements related to India’s past that have contributed to the making of India’s present. It will tell the story of 5,000 years of Indian civilisation, said officials, adding that the name signifies the civilisation’s “perennial” nature."
+            },
+            {
+                "type": "text",
+                "value": "<strong>Other Important Articles Covering the same topic:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>📍</strong><a href=\"https://indianexpress.com/article/india/in-the-works-worlds-largest-museum-with-indias-story-of-5000-yrs-8868446/\" class=\"\" rel=\"noopener\">In the works, world’s largest museum with India’s story of 5,000 yrs</a>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Previous year UPSC Mains Question Covering similar theme:</strong><br>\n📍Safeguarding the Indian art heritage is the need of the moment. Discuss. <strong>(UPSC, GS1, 2018)</strong><br>\n📍Indian Philosophy and tradition played a significant role in conceiving and shaping the monuments and their art in India. Discuss.<strong> (UPSC, GS1, 2020)</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<span style=\"color: #ff0000\"><strong>Economy</strong></span>"
+            },
+            {
+                "type": "text",
+                "value": "<strong><a href=\"https://indianexpress.com/article/explained/explained-economics/india-eu-fta-trade-deal-exports-tariffs-eu-regulations-11008454/\" class=\"\" rel=\"noopener\">India, EU set to sign free trade agreement today</a></strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Syllabus:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Preliminary Examination:&nbsp;</strong>Current events of national and international importance."
+            },
+            {
+                "type": "text",
+                "value": "<strong>Main Examination:&nbsp;</strong>General Studies II: Bilateral, regional and global groupings and agreements involving India and/or affecting India’s interests."
+            },
+            {
+                "type": "text",
+                "value": "<strong>What’s the ongoing story:</strong> India and the European Union (EU)&nbsp;<a href=\"https://indianexpress.com/article/india/india-eu-european-union-free-trade-agreement-signing-brussels-narendra-modi-2-billion-market-11006264/\" rel=\"noopener\"><strong>are all set to sign a historic free trade agreement</strong></a>&nbsp;(FTA) on Wednesday during Prime Minister Narendra Modi’s visit to Brussels."
+            },
+            {
+                "type": "text",
+                "value": "<strong>Key Points to Ponder:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "• <strong>Map Work-</strong>member countries of the European Union"
+            },
+            {
+                "type": "text",
+                "value": "• India-European Union (EU) bilateral relations—Know the background"
+            },
+            {
+                "type": "text",
+                "value": "• What are the key areas of cooperation between India and the European Union?"
+            },
+            {
+                "type": "text",
+                "value": "• What are the contentious issues between India and the European Union?"
+            },
+            {
+                "type": "text",
+                "value": "• How India’s strategic relationship with Europe is evolving in the light of changing global geopolitics."
+            },
+            {
+                "type": "text",
+                "value": "• How should India and Europe navigate their relationship in present global situation?"
+            },
+            {
+                "type": "text",
+                "value": "• India and the European Union have been negotiating a Free Trade Agreement (FTA) for years. What are the key sticking points in the negotiations, and how can they be resolved to strengthen bilateral economic relations?"
+            },
+            {
+                "type": "text",
+                "value": "• How can India and Europe enhance their security and defense cooperation in the wake of shifting U.S. policies?"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Key Takeaways:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "• Negotiations for what has been called the “the mother of all deals” took around two decades — a period of volatility that affected the competitiveness of India’s labour-intensive exports."
+            },
+            {
+                "type": "text",
+                "value": "• Once implemented, likely from next year, the agreement will eliminate tariffs on 70% of tariff lines, covering 90.7% of India’s exports. These include key labour-intensive sectors such as textiles, leather and footwear, tea, coffee, spices, sports goods, toys, gems and jewellery, and certain marine products. It will also give India preferential access to European markets across 97% of tariff lines, covering 99.5% of trade value."
+            },
+            {
+                "type": "text",
+                "value": "• In return, India will open up its highly protected sectors such as automobiles and alcoholic beverages, meeting a key demand from most Western trade partners."
+            },
+            {
+                "type": "text",
+                "value": "• About 70% tariff lines covering 90.7% of India’s exports will have immediate duty elimination for important labour-intensive sectors such as textiles, leather and footwear, tea, coffee, spices, sports goods, toys, gems and jewellery and certain marine products, amongst others."
+            },
+            {
+                "type": "text",
+                "value": "• Unlike the US trade deal, which is not WTO-compliant, the EU deal is one of the most comprehensive agreements India has entered into. Beyond goods, India’s services sector would also gain from the integration with the EU service economy, which is one of the most advanced in the world."
+            },
+            {
+                "type": "text",
+                "value": "• A point of contention remains the EU’s growing regulations as the bloc aims to aggressively cut its reliance on China. One of the key reasons for India and the EU to restart negotiations in 2022 was China’s growing trade surplus."
+            },
+            {
+                "type": "text",
+                "value": "<strong>Do You Know:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "• In one word, regulations. Within a span of a few months, about eight regulations are set to come into effect, threatening India’s current annual exports worth $72 billion. And India has been approaching the WTO on these issues since regulations don’t seem to be on the negotiating table.<br>\nOn November 30, India joined 19 countries, including Argentina, Australia, Brazil, Canada, Japan, Mexico, Peru and the United States, among others last month to flag “anticipated adverse implications” in light of the European Commission’s proposal of December 2025 to change the EU Maximum Residue Level (MRL) framework."
+            },
+            {
+                "type": "text",
+                "value": "• A Maximum Residue Limit (MRL) is the highest concentration of a chemical residue legally permitted in or on food or animal feed when agricultural inputs are applied according to Good Agricultural Practice (GAP). Indian exporters have long alleged that the EU uses strict MRL levels to block food product imports."
+            },
+            {
+                "type": "text",
+                "value": "• Months after India and the EU concluded negotiations in January 2026, India in July told the WTO that the EUDR’s stringent requirements are likely to impact food security and price volatility, and disrupt global supply chains, including through unintended perverse environmental outcomes, such as wastage or destruction of otherwise sustainable products."
+            },
+            {
+                "type": "text",
+                "value": "• The EU has failed to disclose the scientific basis on which it has selected the relevant commodities and the evidence to demonstrate that the targeted products pose a high risk of deforestation. “We are concerned about the burdensome complexity and cost of the geolocation and traceability requirements under the EUDR,” India said."
+            },
+            {
+                "type": "text",
+                "value": "• India’s agricultural and food exports to the European Union reached €3.8 billion in 2025. The EU emerged as the third-largest market for Indian seafood exports, accounting for 18.94 per cent of total export value, worth $1.593 billion, as per the Commerce and Industry Ministry."
+            },
+            {
+                "type": "text",
+                "value": "<strong>Other Important Articles Covering the same topic:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "📍<a href=\"https://indianexpress.com/article/opinion/columns/c-raja-mohan-writes-in-trumps-world-india-and-europe-need-each-other-9856313/\" class=\"\" rel=\"noopener\">Looking again at EU</a>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Previous year UPSC Prelims Question Covering similar theme:</strong><br>\n3) Which of the following countries are members of the European Union ?<strong> (UPSC CSE, 2026)</strong><br>\n1. Belarus<br>\n2. Poland<br>\n3. Germany<br>\n4. Switzerland<br>\nSelect the answer using the code given below :<br>\n(a) 1, 2 and 4<br>\n(b) 1 and 4 only<br>\n(c) 2 and 3<br>\n(d) 2 and 4 only"
+            },
+            {
+                "type": "text",
+                "value": "4) Consider the following statements:<strong> (UPSC CSE, 2023)</strong><br>\nThe ‘Stability and Growth Pact’ of the European Union is a treaty that<br>\n1. limits the levels of the budgetary deficit of the countries of the European Union<br>\n2. makes the countries of the European Union to share their infrastructure facilitie<br>\n3. enables the countries of the European Union to share their technologie<br>\nHow many of the above statements are correct<br>\n(a) Only one<br>\n(b) Only two<br>\n(c) All three<br>\n(d) None"
+            },
+            {
+                "type": "text",
+                "value": "<span style=\"color: #ff0000\"><strong>Explained</strong></span>"
+            },
+            {
+                "type": "text",
+                "value": "<strong><a href=\"https://indianexpress.com/article/explained/explained-culture/taj-mahal-panel-sold-rs-1-23-crore-history-debate-11006946/\" class=\"\" rel=\"noopener\">Taj Mahal panel auction: History, legal limits of restitution efforts</a></strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Syllabus:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Preliminary Examination:</strong> Current events of national and international importance."
+            },
+            {
+                "type": "text",
+                "value": "<strong>Mains Examination:&nbsp;</strong>General Studies I: Indian culture will cover the salient aspects of Art Forms, literature and Architecture from ancient to modern times."
+            },
+            {
+                "type": "text",
+                "value": "<strong>What’s the ongoing story:</strong> Last week, a marble panel associated with the Taj Mahal&nbsp;<a href=\"https://indianexpress.com/article/india/taj-mahal-marble-panel-picked-up-1816-rs-1-23-crore-uk-sale-11000415/\" class=\"\" rel=\"noopener\">went for Rs 1.23 crore at a sale by UK-based</a>&nbsp;auction house Lyon &amp; Turnbull."
+            },
+            {
+                "type": "text",
+                "value": "<strong>Key Points to Ponder:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "• What is pietra dura?"
+            },
+            {
+                "type": "text",
+                "value": "• Pietra dura—Know its artistic and architectural significance with reference to the marble panel associated with the Taj Mahal."
+            },
+            {
+                "type": "text",
+                "value": "• Who was Colonel Pownoll Phipps?"
+            },
+            {
+                "type": "text",
+                "value": "• How is Colonel Pownoll Phipps associated with the Taj Mahal?"
+            },
+            {
+                "type": "text",
+                "value": "• What are the distinctive artistic features of the auctioned marble panel?"
+            },
+            {
+                "type": "text",
+                "value": "• How the auctioned marble panel is connected with the decorative work on Shah Jahan’s cenotaph?"
+            },
+            {
+                "type": "text",
+                "value": "• What is cultural restitution?"
+            },
+            {
+                "type": "text",
+                "value": "• What is the UNESCO Convention of 1970 on the Means of Prohibiting and Preventing the Illicit Import, Export and Transfer of Ownership of Cultural Property?"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Key Takeaways:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "• It was taken by East India Company colonel Pownoll Phipps from the Taj Mahal in 1816 while he was overseeing repairs at the monument during his tenure as the Fort-Adjutant and Barrack-Master in Agra. Phipps’s son’s memoirs note that he found them in a “souterrain” (underground passage or chamber) of the monument."
+            },
+            {
+                "type": "text",
+                "value": "• The sale has raised several questions, including about the colonial administration’s complex relationship with India’s heritage: colonial officials took objects from monuments they were responsible for protecting and preserving. It has also revived the question of repatriation."
+            },
+            {
+                "type": "text",
+                "value": "• But there is a more fundamental question about the panel itself: was it ever part of the Taj Mahal, or was it an unused repair component or a replica made to document the monument’s decoration? And does that distinction alter the case for its return?"
+            },
+            {
+                "type": "text",
+                "value": "• The pietra dura inlaid panel was one of two such marble slabs that Colonel Phipps took, and it remained in the Phipps family for over 200 years, before the recent auction.<br>\nThe rectangular white slab features chamfered corners (the sharp point of the corner cut at an angle) and is inlaid with a floral pattern at the centre with semi-precious stones, including agate, jasper and chalcedony. An arabesque border of florets and leaves surrounds it."
+            },
+            {
+                "type": "text",
+                "value": "• The auction house’s provenance note states that the design resembles that on the cenotaph of Mughal emperor Shah Jahan. “The central scroll on this panel is very similar to the left hand scroll on top of the same cenotaph, with some elaboration and the addition of an extra floret,” the auction house has noted. But it does not categorically clarify if it was a piece of the monument, leaving room for three possibilities: it was an original architectural element of Taj Mahal, it was recreated for repairs to the monument, or it was a documentary replica made to record the monument’s decoration."
+            },
+            {
+                "type": "text",
+                "value": "• Historian Rana Safvi has argued that it was the latter, calling the<br>\nslab a “not-so-fine-adaptation of one floral spray on the left side of Shah Jahan’s cenotaph with a floral border that is also on cenotaph.”"
+            },
+            {
+                "type": "text",
+                "value": "• While the auction note points out the resemblance, Safvi notes the nuanced differences: “The floral vines on the monument are more delicate and intricate, with individual petals composed of several tiny pieces of different stones. On the auctioned panel, the flowers are large enough to be identified. That economy is the signature of commercial production: faster, cheaper, showier. Seventeenth-century atelier work was paid for by the Mughal treasury and had no reason to economise,” she wrote on X."
+            },
+            {
+                "type": "text",
+                "value": "<strong>Do You Know:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "• India’s ability to legally compel the return of the panel is restricted by the laws in India and the UK, as well as the limitations of the 1970 UNESCO Convention. The UNESCO Convention, adopted in 1970, establishes a framework to prevent illicit trade, looting and smuggling of cultural property. But it cannot be implemented retroactively. Because India ratified it in 1977, and the UK in 2002, cultural objects removed during India’s imperial years remain out of the Convention’s scope. It is for the same reason that India’s own Antiquities and Art Treasures Act, 1972, which came into force in 1976, cannot be applied retrospectively to establish the illegality of Phipps’s removal of the panels in 1816."
+            },
+            {
+                "type": "text",
+                "value": "• Under the UK’s Limitation Act 1980, the statute of limitations on ownership of an object is six years, with special provisions for theft. Establishing that Phipps’s acquisition of the panel constituted theft would thus be crucial to any legal claim for its return."
+            },
+            {
+                "type": "text",
+                "value": "• In the case of the Taj Mahal panel, the Indian government could initiate a request for restitution. Article 15 of the UNESCO Convention allows countries to enter into special agreements for the return of cultural objects removed before the Convention came into force. Such an arrangement would, however, depend on the willingness of the UK government and the panel’s new, undisclosed owner.<br>\nIf the buyer is a public institution, India could seek its voluntary return through cultural diplomacy. If it is a private collector, the government would have limited means to compel a return. A voluntary donation or negotiated acquisition would remain possibilities."
+            },
+            {
+                "type": "text",
+                "value": "• Pietra dura (known in India as parchin kari) is a stone-inlay craft where cut, polished semi-precious stones are fitted into carved hollows in marble so tightly that the seams are nearly invisible. White or colored marble bases paired with hard, semi-precious stones such as agate, jasper, chalcedony, carnelian, lapis lazuli, malachite, and turquoise."
+            },
+            {
+                "type": "text",
+                "value": "<strong>Other Important Articles Covering the same topic:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "📍<a href=\"https://indianexpress.com/article/opinion/columns/auction-of-taj-mahal-marble-was-lawful-not-right-pietra-dura-11001476/\" class=\"\" rel=\"noopener\">Auction of Taj Mahal marble was lawful. That doesn’t make it right</a>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Previous year UPSC Prelims Question Covering similar theme:</strong><br>\n5) With reference to the cultural history of India, consider the following statements: <strong>(UPSC CSE, 2018)</strong><br>\n1. White marble was used in making Buland Darwaza and Khankah at Fatehpur Sikri.<br>\n2. Red Sandstone and marble were used in making Bara Imambara and Rumi Darwaza in <a rel=\"noopener\" class=\"keywordtourl\" href=\"https://indianexpress.com/section/cities/lucknow/\">Lucknow</a>.<br>\nWhich of the following statements given above is/are correct?<br>\n(a) 1 only<br>\n(b) 2 only<br>\n(c) Both 1 and 2<br>\n(d) Neither 1 nor 2"
+            },
+            {
+                "type": "text",
+                "value": "<strong><a href=\"https://indianexpress.com/article/explained/bengal-coal-mine-explosion-methane-blast-57-workers-trapped-11006874/\" class=\"\" rel=\"noopener\">Blast, shockwave: The chain reaction that trapped miners</a></strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Syllabus:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Preliminary Examination:</strong> Current events of national and international importance"
+            },
+            {
+                "type": "text",
+                "value": "<strong>What’s the ongoing story:</strong> A methane&nbsp;<a href=\"https://indianexpress.com/article/cities/kolkata/bengal-asansol-mine-blast-deaths-bodies-recovered-11007524/\" class=\"\" rel=\"noopener\">explosion in a coal mine</a>&nbsp;near West Bengal’s Asansol Sunday (December 13) has killed at least 18 miners, with 39 others believed to be trapped at depths of around 400 metres."
+            },
+            {
+                "type": "text",
+                "value": "<strong>Key Points to Ponder:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "• What is methane?"
+            },
+            {
+                "type": "text",
+                "value": "• Why is methane considered a major safety hazard in underground coal mining?"
+            },
+            {
+                "type": "text",
+                "value": "• What is mine ventilation?"
+            },
+            {
+                "type": "text",
+                "value": "• What is the Davy lamp?"
+            },
+            {
+                "type": "text",
+                "value": "• How can a methane explosion trigger a secondary coal-dust explosion?"
+            },
+            {
+                "type": "text",
+                "value": "• Why can an explosion inside an underground mine produce a powerful blast wave?"
+            },
+            {
+                "type": "text",
+                "value": "• Why is carbon monoxide particularly dangerous following an underground coal mine explosion?"
+            },
+            {
+                "type": "text",
+                "value": "<strong>Key Takeaways:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "• Rescuers are racing against time, but the effects of the explosion at Chinakuri No. 3 Colliery in Kulti area complicating every step of the effort to reach them deep underground."
+            },
+            {
+                "type": "text",
+                "value": "• Methane is a naturally occurring colourless, odourless and flammable gas. At high concentrations, it can cause suffocation, unconsciousness and death.<br>\nIt is generated during the formation of coal over millions of years. Some of this gas gets trapped in underground coal seams — layers of coal between layers of rock — and gets released during mining."
+            },
+            {
+                "type": "text",
+                "value": "• This is why even the earliest mines have relied on some form of ventilation to dilute methane and other harmful gases, such as carbon monoxide. In the 1800s, miners also started using the Davy lamp, which lets light pass through but absorbs heat, to prevent explosions. Canaries were also used to detect carbon monoxide poisoning between the late 19th and late 20th centuries."
+            },
+            {
+                "type": "text",
+                "value": "• Today, in normal underground coal mining, exhaust ventilation systems continuously draw out methane and other toxic gases generated during extraction, ensuring gas concentrations remain well below explosive limits before regulated blasting is carried out."
+            },
+            {
+                "type": "text",
+                "value": "<strong>Do You Know:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "• On Sunday evening, mine officials carried out blasting operations in an area where methane had already accumulated to a high concentration, according to preliminary technical assessments by rescue officials."
+            },
+            {
+                "type": "text",
+                "value": "• “For some reason, where there was a lethal concentration, they must have carried out blasting operations right over that,” a senior rescue official at the site told The Indian Express. “Because of that, the concentrated methane caught fire. As soon as it burned, that primary methane explosion happened,” the official said."
+            },
+            {
+                "type": "text",
+                "value": "• The methane blast took place in a congested area with no free air, sending the accumulated coal dust and small particles airborne. These “aerosolised” particles then caught fire, “triggering a secondary coal-dust explosion and generating massive amounts of gas”, the official said."
+            },
+            {
+                "type": "text",
+                "value": "• Because an underground mine functions as an enclosed chamber, the rapidly expanding superheated air had nowhere to escape. “This expanded air had nowhere to expand into, so a massive air thrust was created because of the blast,” the official said. This damaged the mine’s main mechanical ventilation system — its primary fan broke down. “That thrust travelled all the way forward nearly 3 km and caused damage right at the entry to those working there. Such a strong thrust happened that even the concrete roof of the fan and the house behind broke apart.”"
+            },
+            {
+                "type": "text",
+                "value": "• The methane explosion and subsequent coal-dust fire likely produced carbon monoxide. And the breakdown of the ventilation system caused such gases and dense smoke to accumulate in the mine."
+            },
+            {
+                "type": "text",
+                "value": "<strong>Other Important Articles Covering the same topic:</strong>"
+            },
+            {
+                "type": "text",
+                "value": "📍<a href=\"https://indianexpress.com/article/cities/kolkata/carbon-monoxide-to-no-comms-5-big-challenges-in-bengal-mine-rescue-11006698/\" class=\"\" rel=\"noopener\">Carbon monoxide to no comms: 5 big challenges in Bengal mine rescue</a>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>PRELIMS ANSWER KEY</strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>1.(c) 2.(a) 3.(c) 4.(a) 5.(d) </strong>"
+            },
+            {
+                "type": "text",
+                "value": "<strong>For any queries and feedback, contact </strong><strong>priya.shukla@</strong><a href=\"https://indianexpress.com/\" class=\"\" rel=\"noopener\">indianexpress.com</a>"
+            }
+        ],
+        "date": "2026-12-18"
+    },
+    {
         "category": "UPSC Quizzes",
         "title": "UPSC Essentials | Daily subject-wise quiz : Science and Technology MCQs on triple-star system, battery cell and more (Week 191)",
         "url": "https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/upsc-daily-subject-wise-quiz-science-and-technology-week-191-10988837/",
